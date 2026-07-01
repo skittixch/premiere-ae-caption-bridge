@@ -1,0 +1,19 @@
+{
+  "name": "premiere-ae-caption-bridge",
+  "version": "0.1.0",
+  "private": false,
+  "description": "A CEP panel and local worker pattern for sending track-selected Premiere transcript captions into editable After Effects comps.",
+  "type": "module",
+  "scripts": {
+    "judge": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/judge-package.ps1"
+  },
+  "keywords": [
+    "premiere-pro",
+    "after-effects",
+    "cep",
+    "captions",
+    "whisper"
+  ],
+  "license": "MIT"
+}
+

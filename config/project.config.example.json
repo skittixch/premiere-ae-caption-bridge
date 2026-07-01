@@ -1,0 +1,37 @@
+{
+  "schema": "premiere-ae-caption-bridge-config.v1",
+  "projectName": "Example Caption Project",
+  "projectRoot": "D:/Projects/example-caption-project",
+  "queueRoot": "D:/Projects/example-caption-project/working/caption-bridge/queue",
+  "outputRoot": "D:/Projects/example-caption-project/working/caption-bridge/outputs",
+  "captionJobPath": "D:/Projects/example-caption-project/working/caption-bridge/caption-job.json",
+  "latestSourcePath": "D:/Projects/example-caption-project/working/caption-bridge/latest-source.json",
+  "phraseTextPath": "D:/Projects/example-caption-project/working/caption-bridge/caption-phrases-user.txt",
+  "phraseOutputPath": "D:/Projects/example-caption-project/working/caption-bridge/outputs/caption_phrases.txt",
+  "wordTimingsPath": "D:/Projects/example-caption-project/working/caption-bridge/outputs/word_timings.json",
+  "statusPath": "D:/Projects/example-caption-project/working/caption-bridge/caption-launch-status.json",
+  "handoffPath": "D:/Projects/example-caption-project/working/caption-bridge/caption-handoff.txt",
+  "pythonExecutable": "python",
+  "workerLauncherPath": "D:/Projects/premiere-ae-caption-bridge/scripts/run-caption-bridge.ps1",
+  "workerScriptPath": "D:/Projects/premiere-ae-caption-bridge/worker/prepare_caption_job.py",
+  "afterEffectsBuildScriptPath": "D:/Projects/premiere-ae-caption-bridge/after-effects/BuildCaptionComp.jsx",
+  "afterEffectsProjectPath": "D:/Projects/example-caption-project/working/AfterEffects/captions.aep",
+  "afterEffectsExecutable": "C:/Program Files/Adobe/Adobe After Effects 2026/Support Files/AfterFX.com",
+  "afterEffectsRunnerScript": "D:/Projects/example-caption-project/working/caption-bridge/CaptionCompJobRunner.jsx",
+  "audioExportPreset": "C:/Program Files/Adobe/Adobe Media Encoder 2026/MediaIO/systempresets/3F3F3F3F_41494646/AIFF 48kHz.epr",
+  "transcriberCommandTemplate": "",
+  "comp": {
+    "name": "Editable Caption Comp",
+    "width": 1440,
+    "height": 2560,
+    "frameRate": 30
+  },
+  "style": {
+    "font": "MADEDillan",
+    "textTransform": "uppercase",
+    "fontSize": 138,
+    "strokeWidth": 12,
+    "bottomPct": 0.11,
+    "maxWordsPerCaption": 2
+  }
+}

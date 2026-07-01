@@ -1,0 +1,17 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+*.log
+*.aep
+*.prproj
+*.aiff
+*.wav
+*.mp4
+*.mov
+queue/
+outputs/
+local.config.json
+caption-launch-options.json
+caption-launch-status.json

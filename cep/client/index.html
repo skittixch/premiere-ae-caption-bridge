@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Premiere AE Caption Bridge</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <main class="panel">
+    <header>
+      <h1>Caption Bridge</h1>
+      <p id="projectState">Checking active sequence...</p>
+    </header>
+
+    <section class="controls">
+      <label for="trackSelect">Audio track</label>
+      <div class="row">
+        <select id="trackSelect">
+          <option value="1">A1</option>
+        </select>
+        <button id="refreshButton" type="button" class="secondary compact">Refresh</button>
+      </div>
+      <button id="transcribeButton" type="button">Transcribe Track</button>
+    </section>
+
+    <section class="editor">
+      <label for="phraseText">Caption timing text</label>
+      <textarea id="phraseText" spellcheck="false" placeholder="Transcribe a track to fill this with pipe-delimited caption groups."></textarea>
+    </section>
+
+    <section class="controls">
+      <label for="compositionMode">After Effects</label>
+      <select id="compositionMode">
+        <option value="replace">Replace existing caption comp</option>
+        <option value="new">Make new rebuild comp</option>
+      </select>
+      <button id="recreateButton" type="button">Re-create in After Effects</button>
+    </section>
+
+    <pre id="statusLog">Ready.</pre>
+  </main>
+
+  <script src="./lib/CSInterface.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
+
